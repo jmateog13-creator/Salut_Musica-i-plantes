@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sinfonía Vegetal: El Secreto Musical de las Plantas</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        /* Estilos personalizados para emular el look de National Geographic */
+        body {
+            font-family: 'Merriweather', serif;
+            background-color: #fdfdfd;
+        }
+        h1, h2, h3, h4, h5, h6, .font-sans {
+            font-family: 'Lato', sans-serif;
+        }
+        .natgeo-yellow {
+            background-color: #FFC700;
+        }
+        .border-natgeo-yellow {
+            border-color: #FFC700;
+        }
+        .text-natgeo-yellow {
+            color: #FFC700;
+        }
+        /* Línea decorativa */
+        .title-line::after {
+            content: '';
+            display: block;
+            width: 100px;
+            height: 3px;
+            background-color: #FFC700;
+            margin-top: 1rem;
+        }
+        .question-item {
+            border-left: 3px solid transparent;
+            padding-left: 1rem;
+            transition: border-color 0.3s;
+        }
+        .question-item.correct {
+            border-left-color: #22c55e; /* green-500 */
+        }
+        .question-item.incorrect {
+            border-left-color: #ef4444; /* red-500 */
+        }
+        /* Desactiva la selecció de text */
+        .no-copy {
+            -webkit-user-select: none; /* Safari */
+            -moz-user-select: none;    /* Firefox */
+            -ms-user-select: none;     /* IE 10+ and Edge */
+            user-select: none;         /* Standard syntax */
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-800 no-copy">
+
+    <!-- Header -->
+    <header class="border-b sticky top-0 bg-white z-10">
+        <nav class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-4">
+                <div class="natgeo-yellow p-2">
+                    <h1 class="text-black font-black text-xl tracking-tighter">NATURA SECRETA</h1>
+                </div>
+                <ul class="hidden md:flex space-x-6 uppercase text-sm font-bold">
+                    <li><a href="#" class="hover:text-natgeo-yellow transition-colors">Ciència</a></li>
+                    <li><a href="#" class="hover:text-natgeo-yellow transition-colors">Naturalesa</a></li>
+                    <li><a href="#" class="hover:text-natgeo-yellow transition-colors">Medi Ambient</a></li>
+                    <li><a href="#" class="hover:text-natgeo-yellow transition-colors">Història</a></li>
+                </ul>
+            </div>
+            <a href="#" class="natgeo-yellow text-black font-bold py-2 px-4 uppercase text-sm hidden sm:block hover:bg-opacity-90 transition-colors">Subscriu-te</a>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-8 md:py-12">
+        <article class="max-w-4xl mx-auto">
+            
+            <!-- Article Header -->
+            <header class="mb-8">
+                <p class="text-sm uppercase font-bold text-gray-500">Bioacústica Vegetal</p>
+                <h1 class="text-4xl md:text-5xl font-black text-gray-900 my-3 leading-tight">Les Plantes Tenen Orelles? El Secret de la Simfonia Vegetal</h1>
+                <div class="title-line"></div>
+                <p class="text-lg md:text-xl text-gray-600 mt-4 font-light italic">Podria una melodia de Mozart fer créixer els teus geranis més forts? La ciència investiga una idea sorprenent: les plantes no només reaccionen a la llum i a l'aigua, sinó també al so.</p>
+                <p class="mt-6 text-sm text-gray-500">Per l'equip de redacció de Natura Secreta</p>
+            </header>
+
+            <!-- Article Body -->
+            <div class="prose lg:prose-xl max-w-none text-lg leading-relaxed text-gray-800">
+                <p>La idea que les plantes poden percebre sons no és nova. El mateix <strong>Charles Darwin</strong>, al seu llibre de 1880 "El poder del moviment en les plantes", va intentar tocar el fagot a una mimosa per veure si reaccionava. Tot i que el seu experiment no va funcionar, va obrir la porta a una pregunta fascinant. Avui, el camp de la <strong>bioacústica vegetal</strong> utilitza tecnologia moderna per demostrar que, efectivament, les plantes viuen en un món ple de vibracions que les afecten directament.</p>
+
+                <h2 class="text-3xl font-bold mt-12 mb-4 border-b-2 border-natgeo-yellow pb-2">Com "Escolta" una Planta Sense Orelles?</h2>
+                <p>És la primera pregunta que ens fem tots. Evidentment, les plantes no tenen sistema auditiu com els animals. El seu secret no està en "escoltar" la lletra d'una cançó, sinó en <strong>sentir les vibracions</strong>. El so no és més que ones que viatgen per l'aire. Les plantes, amb tota la seva superfície, actuen com a membranes gegants que capten aquestes microvibracions, provocant respostes biològiques.</p>
+                
+                <!-- Callout Box -->
+                <aside class="bg-gray-50 border-l-4 border-natgeo-yellow p-6 my-8 rounded-r-lg">
+                    <h3 class="text-xl font-bold font-sans mb-2">PETIT DICCIONARI CIENTÍFIC</h3>
+                    <ul class="list-disc list-inside space-y-2 text-base">
+                        <li><strong>Vibració:</strong> Un moviment ràpid i repetit. El so és una forma de vibració.</li>
+                        <li><strong>Freqüència (Hz):</strong> El nombre de vibracions per segon.</li>
+                        <li><strong>Cèl·lula vegetal:</strong> La unitat bàsica de vida d'una planta.</li>
+                        <li><strong>Estomes:</strong> Porus minúsculs a les fulles que la planta utilitza per respirar.</li>
+                    </ul>
+                </aside>
+
+                <h2 class="text-3xl font-bold mt-12 mb-4 border-b-2 border-natgeo-yellow pb-2">Dels Pioners als Estudis Moderns</h2>
+                <p>Als anys 60, el <strong>Dr. T. C. Singh</strong>, cap de Botànica a la Universitat d'Annamalai (Índia), va demostrar que plantes de bàlsam exposades a música clàssica índia creixien un 20% més en alçada i un 72% més en biomassa. Més tard, als anys 70, els experiments de <strong>Dorothy Retallack</strong> al Colorado Woman's College van popularitzar la idea. Va observar que les plantes exposades a Bach o Ravi Shankar s'inclinaven cap a l'altaveu, mentre que les exposades a rock dur creixien de manera desigual i s'allunyaven d'ell. Tot i que els seus mètodes avui es consideren poc rigorosos, van inspirar a molts.</p>
+                <p>La ciència actual ha confirmat aquestes intuïcions. Un estudi de <strong>Heidi Appel i Rex Cocroft</strong> de la Universitat de Missouri, publicat a *Oecologia* (2014), va demostrar que les plantes són capaces de distingir les vibracions produïdes per erugues en mastegar les seves fulles. En resposta, la planta augmentava la producció de defenses químiques per a ser menys apetitosa. No reaccionava, en canvi, a vibracions de vent o d'altres insectes, demostrant una percepció molt específica.</p>
+
+                <h2 class="text-3xl font-bold mt-12 mb-4 border-b-2 border-natgeo-yellow pb-2">Com Funciona? El Mecanisme Secret</h2>
+                <p>La ciència ha identificat diversos mecanismes:</p>
+                <ol class="list-decimal list-inside space-y-2 mt-4">
+                    <li><strong>Moviment dins la cèl·lula:</strong> El Dr. Singh ja va observar que el so accelerava el moviment del protoplasma (el fluid cel·lular). Això millora el transport de nutrients, com si una cinta transportadora anés més de pressa.</li>
+                    <li><strong>Activació de gens:</strong> Investigadors de Corea del Sud, com <strong>Mi-Jeong Jeong</strong>, han demostrat que certes freqüències poden "encendre" o "apagar" gens específics. Per exemple, van identificar dos gens de l'arròs (rbcS i Ald) que s'activaven amb sons de 250 Hz, fent que la planta estigués més preparada per créixer o defensar-se.</li>
+                </ol>
+
+                <h2 class="text-3xl font-bold mt-12 mb-4 border-b-2 border-natgeo-yellow pb-2">El Futur: Granges Musicals?</h2>
+                <p>Aquesta recerca obre la porta a una "agricultura sònica", on es podrien utilitzar sons específics per accelerar el creixement, millorar el sabor o augmentar la resistència a les plagues sense necessitat de químics. El món vegetal no és un lloc silenciós, sinó un escenari de vibracions i respostes complexes que tot just comencem a entendre.</p>
+            </div>
+            
+            <!-- Quiz Section -->
+            <section id="quiz-section" class="mt-16 border-t-4 border-natgeo-yellow pt-8">
+                <h2 class="text-3xl font-bold font-sans mb-2">Un Experiment de Lectura</h2>
+                <p class="mb-6 text-gray-600">A la nostra redacció, volem saber si els nostres lectors llegeixen els articles fins al final. Aquest qüestionari és un petit experiment. Si has llegit l'article, les respostes et seran fàcils. Gràcies per participar!</p>
+
+                <form id="quiz-form" class="space-y-8">
+                    <!-- Questions will be dynamically inserted here by JS -->
+                </form>
+
+                <div class="mt-8 text-center">
+                    <button type="button" id="submit-quiz-btn" class="bg-blue-600 text-white font-bold py-3 px-8 rounded-full hover:bg-blue-700 transition-colors text-lg">Comprova les respostes</button>
+                </div>
+
+                <div id="quiz-results" class="hidden mt-8 p-6 bg-gray-100 rounded-lg text-center">
+                    <h3 class="text-2xl font-bold font-sans">El teu resultat:</h3>
+                    <p id="score-text" class="text-4xl font-black my-4"></p>
+                    <p id="score-message" class="text-lg"></p>
+                </div>
+            </section>
+
+        </article>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white mt-12">
+        <div class="container mx-auto px-4 py-8 text-center">
+            <div class="natgeo-yellow p-2 inline-block mb-4">
+                <h2 class="text-black font-black text-2xl tracking-tighter">NATURA SECRETA</h2>
+            </div>
+            <p class="text-sm text-gray-400">&copy; 2025 Revista Natura Secreta. Tots els drets reservats.</p>
+            <p class="text-xs text-gray-500 mt-2">Un projecte de divulgació científica inspirat en els grans exploradors del coneixement.</p>
+        </div>
+    </footer>
+
+    <script>
+        const quizData = [
+            { question: "Com s'anomena el camp científic que estudia l'efecte del so en les plantes?", options: ["Botànica musical", "Bioacústica vegetal", "Fitologia sònica"], answer: "Bioacústica vegetal" },
+            { question: "Com 'escolten' les plantes el so?", options: ["A través de les arrels", "Amb orelles microscòpiques", "Sentint les vibracions a la seva superfície"], answer: "Sentint les vibracions a la seva superfície" },
+            { question: "Quin científic famós va intentar tocar el fagot a una planta al segle XIX?", options: ["Isaac Newton", "Charles Darwin", "Albert Einstein"], answer: "Charles Darwin" },
+            { question: "Quin tipus de música semblava beneficiar les plantes en la majoria d'experiments pioners?", options: ["Rock dur", "Silenci absolut", "Música clàssica"], answer: "Música clàssica" },
+            { question: "Què va demostrar l'estudi de Heidi Appel i Rex Cocroft?", options: ["Que a les plantes no els agrada el vent", "Que reaccionen a les vibracions específiques de les erugues", "Que la música de Bach les fa créixer més ràpid"], answer: "Que reaccionen a les vibracions específiques de les erugues" },
+            { question: "Com es diuen els porus de les fulles per on respiren?", options: ["Estomes", "Cèl·lules", "Protoplasma"], answer: "Estomes" },
+            { question: "Què absorbeixen les plantes a través dels estomes?", options: ["Aigua", "Llum solar", "Diòxid de carboni (CO2)"], answer: "Diòxid de carboni (CO2)" },
+            { question: "Què va observar el Dr. T. C. Singh que s'accelerava dins les cèl·lules amb la música?", options: ["La creació de flors", "El moviment del protoplasma", "La caiguda de les fulles"], answer: "El moviment del protoplasma" },
+            { question: "La investigació moderna de Mi-Jeong Jeong suggereix que el so pot...", options: ["Canviar el color de les fulles", "Activar o desactivar gens", "Atraure insectes pol·linitzadors"], answer: "Activar o desactivar gens" },
+            { question: "Com es mesura la freqüència del so?", options: ["En metres", "En graus Celsius", "En Hertzs (Hz)"], answer: "En Hertzs (Hz)" },
+            { question: "Quina és la unitat bàsica de vida d'una planta?", options: ["La fulla", "L'arrel", "La cèl·lula vegetal"], answer: "La cèl·lula vegetal" },
+            { question: "Com s'anomena la futura aplicació d'aquests descobriments a l'agricultura?", options: ["Agricultura biònica", "Agricultura sònica", "Agricultura melòdica"], answer: "Agricultura sònica" },
+            { question: "Per què sentir les vibracions és clau per a les plantes?", options: ["Perquè no tenen sistema auditiu", "Perquè només els agrada el baix", "Perquè les vibracions porten aigua"], answer: "Perquè no tenen sistema auditiu" },
+            { question: "Quina investigadora dels anys 70 va popularitzar aquestes idees als EUA?", options: ["Heidi Appel", "Marie Curie", "Dorothy Retallack"], answer: "Dorothy Retallack" },
+            { question: "En resposta a les vibracions de les erugues, què feia la planta de l'estudi de 2014?", options: ["Movien les fulles", "Produïen més defenses químiques", "Feien soroll"], answer: "Produïen més defenses químiques" },
+            { question: "El moviment del protoplasma ajuda a transportar...", options: ["Oxigen", "Insectes", "Nutrients i energia"], answer: "Nutrients i energia" },
+            { question: "Què pot fer que els estomes s'obrin més temps?", options: ["La pluja", "La llum directa del sol", "Algunes freqüències de so"], answer: "Algunes freqüències de so" },
+            { question: "Quin és un altre nom per al fluid cel·lular esmentat a l'article?", options: ["Saba", "Nèctar", "Protoplasma"], answer: "Protoplasma" },
+            { question: "L'obertura dels estomes afavoreix directament...", options: ["La fotosíntesi", "La pol·linització", "El creixement de les arrels"], answer: "La fotosíntesi" },
+            { question: "Segons l'article, la percepció de les plantes és...", options: ["General, senten totes les vibracions per igual", "Específica, poden distingir entre tipus de vibracions", "Un mite sense base científica"], answer: "Específica, poden distingir entre tipus de vibracions" },
+            { question: "On són sensibles les plantes a les vibracions?", options: ["Només a les fulles", "Només a les arrels", "A tota la seva superfície"], answer: "A tota la seva superfície" },
+            { question: "Què és una vibració?", options: ["Un tipus de llum", "Un moviment ràpid i repetit", "Una substància química"], answer: "Un moviment ràpid i repetit" },
+            { question: "Quins gens de l'arròs es van veure afectats pel so en els estudis coreans?", options: ["rbcS i Ald", "THC i CBD", "ADN i ARN"], answer: "rbcS i Ald" },
+            { question: "Quin percentatge de biomassa extra van guanyar les plantes del Dr. T. C. Singh?", options: ["Un 20%", "Un 100%", "Un 72%"], answer: "Un 72%" },
+            { question: "El missatge final de l'article és que el món vegetal...", options: ["És simple i ja ho sabem tot", "És un sistema complex que tot just comencem a entendre", "És perillós i cal evitar-lo"], answer: "És un sistema complex que tot just comencem a entendre" }
+        ];
+
+        const quizForm = document.getElementById('quiz-form');
+        const submitBtn = document.getElementById('submit-quiz-btn');
+        const resultsContainer = document.getElementById('quiz-results');
+        const scoreText = document.getElementById('score-text');
+        const scoreMessage = document.getElementById('score-message');
+
+        // Populate the quiz
+        quizData.forEach((item, index) => {
+            const questionElement = document.createElement('div');
+            questionElement.classList.add('question-item');
+            questionElement.id = `question-${index}`;
+            
+            const questionTitle = document.createElement('p');
+            questionTitle.classList.add('font-bold', 'mb-2', 'text-lg');
+            questionTitle.textContent = `${index + 1}. ${item.question}`;
+            
+            const optionsContainer = document.createElement('div');
+            optionsContainer.classList.add('space-y-2');
+            
+            item.options.forEach(option => {
+                const label = document.createElement('label');
+                label.classList.add('flex', 'items-center', 'p-2', 'rounded', 'hover:bg-gray-100', 'cursor-pointer');
+                
+                const input = document.createElement('input');
+                input.type = 'radio';
+                input.name = `question${index}`;
+                input.value = option;
+                input.classList.add('mr-3');
+
+                label.appendChild(input);
+                label.append(option);
+                optionsContainer.appendChild(label);
+            });
+
+            questionElement.appendChild(questionTitle);
+            questionElement.appendChild(optionsContainer);
+            quizForm.appendChild(questionElement);
+        });
+        
+        // Handle quiz submission
+        submitBtn.addEventListener('click', () => {
+            let score = 0;
+            quizData.forEach((item, index) => {
+                const questionDiv = document.getElementById(`question-${index}`);
+                questionDiv.classList.remove('correct', 'incorrect');
+
+                const selectedOption = quizForm.querySelector(`input[name="question${index}"]:checked`);
+                if (selectedOption) {
+                    if (selectedOption.value === item.answer) {
+                        score++;
+                        questionDiv.classList.add('correct');
+                    } else {
+                        questionDiv.classList.add('incorrect');
+                    }
+                } else {
+                    questionDiv.classList.add('incorrect');
+                }
+            });
+
+            scoreText.textContent = `${score} / ${quizData.length}`;
+            
+            if (score === quizData.length) {
+                scoreMessage.textContent = "Perfecte! Es nota que has llegit l'article amb atenció. Gràcies per participar en l'experiment!";
+                scoreText.classList.add('text-green-600');
+                scoreText.classList.remove('text-red-600', 'text-yellow-600');
+            } else if (score >= quizData.length / 2) {
+                scoreMessage.textContent = "Molt bé! Has encertat la majoria. Gràcies per llegir-nos!";
+                 scoreText.classList.add('text-yellow-600');
+                 scoreText.classList.remove('text-red-600', 'text-green-600');
+            } else {
+                scoreMessage.textContent = "Ui, potser caldria rellegir l'article. Gràcies per intentar-ho!";
+                 scoreText.classList.add('text-red-600');
+                 scoreText.classList.remove('text-yellow-600', 'text-green-600');
+            }
+
+            resultsContainer.classList.remove('hidden');
+            resultsContainer.scrollIntoView({ behavior: 'smooth' });
+        });
+
+        // Script per evitar que es copiï el text
+        document.addEventListener('contextmenu', function(e) {
+            e.preventDefault();
+        });
+
+        document.addEventListener('keydown', function(e) {
+            // Desactiva Ctrl+C (Cmd+C en Mac)
+            if ((e.ctrlKey || e.metaKey) && e.key === 'c') {
+                e.preventDefault();
+            }
+        });
+    </script>
+</body>
+</html>
+
